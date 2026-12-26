@@ -1,0 +1,18 @@
+# Media
+
+Clips and pictures of [WireOS](https://github.com/wireos-dev/wireos) and
+[ViewWire](https://github.com/wireos-dev/viewwire), which their documents
+link to. They are kept here, apart from the code, so that a clone of the
+code stays small.
+
+A file is named for what it shows and the release it was recorded from,
+such as `tour-small-v0_4_0.webp`. A file that a document links to is
+never replaced: a new recording gets a new name.
+
+| File | Shows | Recorded with |
+|---|---|---|
+| `tour-small-v0_4_0.webp` | The home screen, the calculator, the folder of demos, and a card flipped in 3D, at 700 × 525 | `scripts/record.py --clip tour` in `wireos`, at v0.4.0 |
+
+## License
+
+[MIT](LICENSE)
