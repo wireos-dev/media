@@ -13,6 +13,7 @@ never replaced: a new recording gets a new name.
 |---|---|---|
 | `tour-small-v0_4_0.webp` | The home screen, the calculator, the folder of demos, and a card flipped in 3D, at 700 × 525 | `scripts/record.py --clip tour` in `wireos`, at v0.4.0 |
 | `tour-small-v0_5_1-dev.webp` | As above, then the Terminal: fastfetch, btop, three themes from its menu, and a larger font, at 700 × 525 | `scripts/record.py --clip tour` in `wireos`, after v0.5.1, before its next release |
+| `tour-small-v0_5_1-dev2.webp` | As above, recorded again without the second fastfetch, at 700 × 525 | `scripts/record.py --clip tour` in `wireos`, after v0.5.1, before its next release |
 
 ## License
 
