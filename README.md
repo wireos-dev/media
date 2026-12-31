@@ -15,6 +15,7 @@ never replaced: a new recording gets a new name.
 | `tour-small-v0_5_1-dev.webp` | As above, then the Terminal: fastfetch, btop, three themes from its menu, and a larger font, at 700 × 525 | `scripts/record.py --clip tour` in `wireos`, after v0.5.1, before its next release |
 | `tour-small-v0_5_1-dev2.webp` | As above, recorded again without the second fastfetch, at 700 × 525 | `scripts/record.py --clip tour` in `wireos`, after v0.5.1, before its next release |
 | `tour-small-v0_7_0-dev.webp` | Calendar's month, week, and day, a note whose list is made as it is typed, and the Terminal with fastfetch and two themes from its system menu, at 700 × 525 | `scripts/record.py --clip tour` in `wireos`, after v0.7.0, before its next release |
+| `ai-tour-small-v0_9_0.webp` | The agent at work: an app written from one line on the home screen, a day length chart; tomorrow's meetings moved an hour later in Calendar; reminders for a trip in Reminders, after it asks what is needed; and a note typed with its toolbar in Notes, at 700 × 525 | `scripts/record.py --clip ai-tour` in `wireos`, at v0.9.0 |
 
 ## License
 
